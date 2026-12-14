@@ -1,0 +1,4 @@
+{"FileVersion":3,"EngineAssociation":"5.8","Modules":[{"Name":"Veil","Type":"Runtime","LoadingPhase":"Default"}],"Plugins":[{"Name":"DLSS","Enabled":true,"Optional":true},{"Name":"StreamlineCore","Enabled":false},{"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},{"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]}]}
+
+
+
